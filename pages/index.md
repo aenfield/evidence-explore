@@ -8,6 +8,16 @@ This page can be found in your project at `/pages/index.md`. Make a change to th
 
 </Details>
 
+```sql customer_names
+SELECT
+  DISTINCT(CONCAT(LastName, ', ', FirstName, ' ', MiddleName)) AS Name
+FROM azure_sql.customers
+ORDER BY
+  Name
+```
+
+<DataTable data={customer_names} />
+
 ```sql orders_by_month
 select
     date_trunc('month', order_datetime) as month,

@@ -1,0 +1,16 @@
+# This file was automatically generated
+type: mssql
+name: azure_sql
+options:
+  user: DP477993
+  authenticationType: default
+  connection_timeout: 30000
+  database: AdventureWorksLT
+  encrypt: true
+  port: 1433
+  request_timeout: 30000
+  server: explore-ade.database.windows.net
+  trust_server_certificate: false
+# Advanced Options, you probably don't want to change this
+buildOptions:
+  batchSize: 1000000
